@@ -34,7 +34,7 @@ I enjoy learning how things work, experimenting with new technologies, contribut
 - Learn the fundamentals before chasing the trends.
 - Focus on consistency over perfection.
 - Build things to understand, not just to showcase.
-- Explore Open Source, learn from others, and contribute whenever possible.
+- Explore Open Source Contributions, learn from others, and contribute whenever possible.
 - Stay curious, experiment, make mistakes, and improve.
 
 ### 🌱 Beyond the Code
