@@ -14,7 +14,7 @@ I enjoy learning how things work, experimenting with new technologies, contribut
 
 - 🧠 Data Structures & Algorithms
 - ⚡ Competitive Programming
-- 💻 Problem-solving and logical thinking
+- 💻 Problem-solving and logical reasoning
 - 🌐 Exploring Web Development
 - 🤖 Learning about AI and emerging technologies
 - 🌍 Exploring Open Source and community-driven development
