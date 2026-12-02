@@ -4,7 +4,7 @@
 
 I'm an Information Technology undergraduate passionate about programming, problem-solving, and exploring the world of technology.
 
-Currently, I'm focused on strengthening my **Data Structures & Algorithms** skills, exploring **Competitive Programming**, and developing a deeper understanding of Computer Science fundamentals.
+Currently, I'm focused on strengthening my **Data Structures & Algorithms** skills, exploring **Competitive Programming**, and developing a deeper understanding of Computer Science.
 
 I enjoy learning how things work, experimenting with new technologies, contributing to Open Source, and turning ideas into something meaningful. I'm still exploring different areas of software development, keeping an open mind about where this journey takes me.
 
