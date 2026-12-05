@@ -7,7 +7,9 @@
   </picture>
 </p>
 ![](https://github-readme-stats.shion.dev/api?username=sumancodex&theme=bear&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-stats.vercel.app/api?username=sumancodex&theme=bear&hide_border=false)<br/>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=sumancodex&theme=bear&hide_border=false" alt="GitHub Contribution Streak" />
+</p>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=sumancodex&theme=bear&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ---
