@@ -1,52 +1,89 @@
 # Hey, I'm Suman Bhattacharya 👋
 
-### IT Undergraduate @ JGEC '30 | Aspiring Software Developer
+### IT Undergraduate @ JGEC '30 | Developer | Problem Solver
 
-I'm an Information Technology undergraduate passionate about programming, problem-solving, and exploring the world of technology & AI.
+I'm an **Information Technology undergraduate at Jalpaiguri Government Engineering College (JGEC)**, passionate about programming, problem-solving, and building useful software.
 
-Currently, I'm focused on strengthening my **Data Structures & Algorithms** skills, exploring **Competitive Programming**, and developing a deeper understanding of Computer Science.
+Currently focused on strengthening my foundations in **Data Structures & Algorithms, Competitive Programming, and Software Development**.
 
-I enjoy learning how things work, experimenting with new technologies, contributing to Open Source, and turning ideas into something meaningful. I'm still exploring different areas of software development, keeping an open mind about where this journey takes me.
+> 💡 Learn consistently. Think logically. Build meaningfully.
 
 ---
 
-### 🎯 Currently Focused On
+## 🧑‍💻 About Me
 
-- 🧠 Data Structures & Algorithms
-- ⚡ Competitive Programming (CP)
-- 💻 Problem-solving and logical reasoning
-- 🌐 Exploring Web Development
-- 🤖 Learning about AI and emerging technologies
-- 🌍 Exploring Open Source and community-driven development
+- 🎓 B.Tech in Information Technology @ JGEC, Class of 2030
+- 🧠 Focused on **DSA, Algorithms & Competitive Programming**
+- 💻 Exploring software development and engineering fundamentals
+- ⚡ Practising problem-solving through coding challenges
+- 🌱 Learning by experimenting, building, and improving
+- 🇮🇳 Based in India
 
-### 🛠️ Languages & Technologies
+---
+
+## ⚙️ Tech Stack
 
 **Languages**
 
-`C` · `C++` · `Python` · `Luau` · `HTML` · `CSS` · `JavaScript` · `SQL`
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,python,c,js" />
+</p>
+
+**Development & Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,git,github,vscode" />
+</p>
 
 **Currently Exploring**
 
-`DSA` · `Competitive Programming` · `Git & GitHub` · `Open Source` · `Web Development` · `AI/ML`
-
-### 💭 A Little About My Approach
-
-- Learn the fundamentals before chasing the trends.
-- Focus on consistency over perfection.
-- Build things to understand, not just to showcase.
-- Explore Open Source Contributions, learn from others, and contribute whenever possible.
-- Stay curious, experiment, make mistakes, and improve.
-
-### 🌱 Beyond the Code
-
-I'm at the beginning of my journey in Computer Science, eager to explore different domains, challenge myself, and keep learning.
-
-I don't have everything figured out yet, and that's exactly what makes this journey exciting.
+`Data Structures & Algorithms` · `Competitive Programming` · `Problem Solving` · `Software Engineering`
 
 ---
 
-### 🤝 Let's Connect
+## 🎯 Current Focus
 
-Always open to learning from fellow developers, collaborating on ideas, exploring Open Source, and connecting with people who enjoy building things.
+| Area | Focus |
+|---|---|
+| 🧠 DSA | Data Structures, Algorithms & Optimization |
+| ⚔️ Competitive Programming | Logical Thinking & Problem Solving |
+| 💻 Development | Writing clean, maintainable code |
+| 🌱 Learning | Core CS & Software Engineering |
 
-**Keep learning. Keep building. Keep improving.** 🚀
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=SumanCodex&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SumanCodex&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=SumanCodex&theme=tokyonight&hide_border=true" width="75%" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SumanCodex&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+</p>
+
+---
+
+## 🌐 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/sumancodex/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:sumanbhattacharya.info@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>Consistency over intensity. Progress over perfection.</i>
+  <br/>
+  <b>Keep coding. Keep growing. 🚀</b>
+</p>
