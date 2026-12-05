@@ -13,7 +13,7 @@ I enjoy learning how things work, experimenting with new technologies, contribut
 ### 🎯 Currently Focused On
 
 - 🧠 Data Structures & Algorithms
-- ⚡ Competitive Programming
+- ⚡ Competitive Programming (CP)
 - 💻 Problem-solving and logical reasoning
 - 🌐 Exploring Web Development
 - 🤖 Learning about AI and emerging technologies
