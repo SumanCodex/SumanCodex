@@ -5,10 +5,6 @@
     <img src="./dark.svg" alt="Suman Bhattacharya, IT undergraduate at JGEC, focused on development, DSA and competitive programming." width="100%">
   </picture>
 </p>
----
-
-## 📊 GitHub Statistics
-
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=SumanCodex&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SumanCodex&layout=compact&theme=tokyonight&hide_border=true" height="165" />
