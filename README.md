@@ -5,18 +5,9 @@
     <img src="./dark.svg" alt="Suman Bhattacharya, IT undergraduate at JGEC, focused on development, DSA and competitive programming." width="100%">
   </picture>
 </p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SumanCodex&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SumanCodex&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=SumanCodex&theme=tokyonight&hide_border=true" width="75%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SumanCodex&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-</p>
+![](https://github-readme-stats.shion.dev/api?username=sumancodex&theme=bear&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=sumancodex&theme=bear&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=sumancodex&theme=bear&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ---
 
