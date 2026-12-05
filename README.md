@@ -6,21 +6,6 @@
   </picture>
 </p>
 ---
-## ⚙️ Tech Stack
-
-**Languages**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=cpp,python,c,js" />
-</p>
-
-**Development & Tools**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,git,github,vscode" />
-</p>
-
----
 
 ## 📊 GitHub Statistics
 
