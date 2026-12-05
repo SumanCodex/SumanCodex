@@ -5,29 +5,7 @@
     <img src="./dark.svg" alt="Suman Bhattacharya, IT undergraduate at JGEC, focused on development, DSA and competitive programming." width="100%">
   </picture>
 </p>
-# Hey, I'm Suman Bhattacharya 👋
-
-### IT Undergraduate @ JGEC '30 | Developer | Problem Solver
-
-I'm an **Information Technology undergraduate at Jalpaiguri Government Engineering College (JGEC)**, passionate about programming, problem-solving, and building useful software.
-
-Currently focused on strengthening my foundations in **Data Structures & Algorithms, Competitive Programming, and Software Development**.
-
-> 💡 Learn consistently. Think logically. Build meaningfully.
-
 ---
-
-## 🧑‍💻 About Me
-
-- 🎓 B.Tech in Information Technology @ JGEC, Class of 2030
-- 🧠 Focused on **DSA, Algorithms & Competitive Programming**
-- 💻 Exploring software development and engineering fundamentals
-- ⚡ Practising problem-solving through coding challenges
-- 🌱 Learning by experimenting, building, and improving
-- 🇮🇳 Based in India
-
----
-
 ## ⚙️ Tech Stack
 
 **Languages**
@@ -41,21 +19,6 @@ Currently focused on strengthening my foundations in **Data Structures & Algorit
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,git,github,vscode" />
 </p>
-
-**Currently Exploring**
-
-`Data Structures & Algorithms` · `Competitive Programming` · `Problem Solving` · `Software Engineering`
-
----
-
-## 🎯 Current Focus
-
-| Area | Focus |
-|---|---|
-| 🧠 DSA | Data Structures, Algorithms & Optimization |
-| ⚔️ Competitive Programming | Logical Thinking & Problem Solving |
-| 💻 Development | Writing clean, maintainable code |
-| 🌱 Learning | Core CS & Software Engineering |
 
 ---
 
