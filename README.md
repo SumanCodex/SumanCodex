@@ -58,17 +58,18 @@ I enjoy learning by doing: experimenting, getting things wrong, debugging, and g
 ## `04 / github_activity`
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SumanCodex&show_icons=true&hide_border=true&bg_color=0b1020&title_color=67e8f9&icon_color=a78bfa&text_color=cbd5e1&rank_icon=github" height="175" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SumanCodex&layout=compact&hide_border=true&bg_color=0b1020&title_color=67e8f9&text_color=cbd5e1" height="175" alt="Top languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=SumanCodex&show_icons=true&hide_border=true&bg_color=0b1020&title_color=67e8f9&icon_color=a78bfa&text_color=ffffff&rank_icon=github" height="175" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SumanCodex&layout=compact&hide_border=true&bg_color=0b1020&title_color=67e8f9&text_color=ffffff" height="175" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=SumanCodex&hide_border=true&background=0b1020&ring=67e8f9&fire=a78bfa&currStreakLabel=67e8f9&sideLabels=cbd5e1&dates=94a3b8" width="90%" alt="GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=SumanCodex&hide_border=true&background=0b1020&ring=67e8f9&fire=a78bfa&currStreakLabel=67e8f9&currStreakNum=ffffff&sideLabels=ffffff&sideNums=ffffff&dates=ffffff" width="90%" alt="GitHub contribution streak" />
 </p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/SumanCodex/SumanCodex/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution snake" />
 </p>
+
 
 ## `05 / principles`
 
