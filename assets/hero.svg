@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="Suman Bhattacharya, IT undergraduate and developer">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050816"/><stop offset=".55" stop-color="#111b3b"/><stop offset="1" stop-color="#24134a"/></linearGradient>
+ <linearGradient id="line" x1="0" x2="1"><stop stop-color="#22d3ee"/><stop offset=".5" stop-color="#818cf8"/><stop offset="1" stop-color="#e879f9"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#8ba3ff" stroke-opacity=".10" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="330" rx="26" fill="url(#bg)"/><rect width="1200" height="330" rx="26" fill="url(#grid)"/>
+<g fill="#b7c8ff">
+ <circle cx="80" cy="70" r="2"><animate attributeName="opacity" values=".15;1;.15" dur="3s" repeatCount="indefinite"/></circle>
+ <circle cx="1080" cy="80" r="2"><animate attributeName="opacity" values="1;.2;1" dur="4s" repeatCount="indefinite"/></circle>
+ <circle cx="1000" cy="260" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="2.7s" repeatCount="indefinite"/></circle>
+ <circle cx="190" cy="250" r="1.8"><animate attributeName="opacity" values="1;.2;1" dur="3.4s" repeatCount="indefinite"/></circle>
+</g>
+<path d="M0 260 C240 210 350 330 600 260 S960 200 1200 250" fill="none" stroke="url(#line)" stroke-width="2" opacity=".55">
+ <animate attributeName="stroke-dasharray" values="0 1500;500 1500;1500 0" dur="7s" repeatCount="indefinite"/>
+</path>
+<g transform="translate(72 78)">
+ <rect x="0" y="0" width="7" height="145" rx="4" fill="url(#line)" filter="url(#glow)"/>
+ <text x="34" y="25" fill="#8be9fd" font-family="monospace" font-size="15" letter-spacing="4">HELLO, WORLD. I'M</text>
+ <text x="30" y="91" fill="#f8fafc" font-family="Arial,Helvetica,sans-serif" font-size="53" font-weight="700">SUMAN BHATTACHARYA</text>
+ <text x="34" y="127" fill="#c4b5fd" font-family="monospace" font-size="19">IT UNDERGRADUATE  /  JGEC '30</text>
+ <text x="34" y="166" fill="#94a3b8" font-family="monospace" font-size="14">BUILDING SKILLS. SOLVING PROBLEMS. STAYING CURIOUS.</text>
+</g>
+<g transform="translate(930 72)" opacity=".95">
+ <rect width="190" height="150" rx="18" fill="#0b1228" stroke="#5263a8" stroke-opacity=".7"/>
+ <circle cx="19" cy="19" r="5" fill="#fb7185"/><circle cx="37" cy="19" r="5" fill="#fbbf24"/><circle cx="55" cy="19" r="5" fill="#34d399"/>
+ <text x="18" y="54" fill="#67e8f9" font-family="monospace" font-size="12">$ whoami</text>
+ <text x="18" y="80" fill="#e2e8f0" font-family="monospace" font-size="12">developer_in_progress</text>
+ <text x="18" y="108" fill="#a5b4fc" font-family="monospace" font-size="12">status: learning</text>
+ <text x="18" y="132" fill="#e879f9" font-family="monospace" font-size="12">focus: DSA + CP<tspan>
+ <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+ </tspan>▌</text>
+</g>
+<rect x="1" y="1" width="1198" height="328" rx="25" fill="none" stroke="url(#line)" stroke-opacity=".55"/>
+</svg>

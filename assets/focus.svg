@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210">
+<defs><linearGradient id="g" x2="1"><stop stop-color="#0e7490"/><stop offset="1" stop-color="#6d28d9"/></linearGradient></defs>
+<rect x="2" y="2" width="896" height="206" rx="20" fill="#0b1020" stroke="#34436d"/>
+<text x="30" y="42" fill="#e2e8f0" font-family="Arial" font-size="19" font-weight="bold">CURRENT QUESTS</text>
+<g font-family="Arial" font-size="15" fill="#dbeafe">
+ <rect x="28" y="64" width="260" height="48" rx="12" fill="#111c35" stroke="#22d3ee"/><text x="48" y="94">01  Data Structures &amp; Algorithms</text>
+ <rect x="320" y="64" width="260" height="48" rx="12" fill="#111c35" stroke="#818cf8"/><text x="340" y="94">02  Competitive Programming</text>
+ <rect x="612" y="64" width="260" height="48" rx="12" fill="#111c35" stroke="#e879f9"/><text x="632" y="94">03  Open Source</text>
+ <rect x="28" y="130" width="260" height="48" rx="12" fill="#111c35" stroke="#818cf8"/><text x="48" y="160">04  Web Development</text>
+ <rect x="320" y="130" width="260" height="48" rx="12" fill="#111c35" stroke="#e879f9"/><text x="340" y="160">05  AI &amp; Emerging Tech</text>
+ <rect x="612" y="130" width="260" height="48" rx="12" fill="#111c35" stroke="#22d3ee"/><text x="632" y="160">06  Computer Science Basics</text>
+</g>
+<path d="M30 193H870" stroke="url(#g)" stroke-width="3" stroke-linecap="round"><animate attributeName="stroke-dasharray" values="0 840;840 0" dur="5s" repeatCount="indefinite"/></path>
+</svg>

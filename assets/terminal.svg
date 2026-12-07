@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">
+<defs><linearGradient id="t" x2="1" y2="1"><stop stop-color="#0b1020"/><stop offset="1" stop-color="#171c35"/></linearGradient><linearGradient id="a"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs>
+<rect x="2" y="2" width="896" height="296" rx="20" fill="url(#t)" stroke="#53618e" stroke-opacity=".7"/>
+<path d="M2 55H898" stroke="#53618e" stroke-opacity=".5"/>
+<circle cx="28" cy="28" r="6" fill="#fb7185"/><circle cx="50" cy="28" r="6" fill="#fbbf24"/><circle cx="72" cy="28" r="6" fill="#34d399"/>
+<text x="450" y="33" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="13">suman@jgec: ~/profile</text>
+<g font-family="monospace" font-size="17">
+ <text x="34" y="94" fill="#67e8f9">$</text><text x="56" y="94" fill="#e2e8f0"> cat about.txt</text>
+ <text x="34" y="128" fill="#a5b4fc">name</text><text x="170" y="128" fill="#e2e8f0">Suman Bhattacharya</text>
+ <text x="34" y="160" fill="#a5b4fc">degree</text><text x="170" y="160" fill="#e2e8f0">B.Tech Information Technology</text>
+ <text x="34" y="192" fill="#a5b4fc">college</text><text x="170" y="192" fill="#e2e8f0">JGEC · Class of 2030</text>
+ <text x="34" y="224" fill="#a5b4fc">currently</text><text x="170" y="224" fill="#e2e8f0">DSA, Competitive Programming, C++</text>
+ <text x="34" y="256" fill="#a5b4fc">mindset</text><text x="170" y="256" fill="#e2e8f0">Learn deeply. Build honestly. Improve daily.</text>
+</g>
+<rect x="31" y="273" width="10" height="17" fill="#67e8f9"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+</svg>
