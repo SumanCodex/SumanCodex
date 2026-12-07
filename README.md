@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=sumancodex&theme=bear&hide_border=false" alt="GitHub Contribution Streak" />
+  <img src="./streak.svg" alt="GitHub Contribution Streak" />
 </p>
 
 ---
