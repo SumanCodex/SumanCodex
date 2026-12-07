@@ -8,8 +8,6 @@
   <img src="https://img.shields.io/badge/OPEN_TO-OPPORTUNITIES-a78bfa?style=for-the-badge&labelColor=0b1020" alt="Open to opportunities" />
 </p>
 
-<h2 align="center">⌁ A developer in progress, by design.</h2>
-
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2600&pause=900&color=67E8F9&center=true&vCenter=true&width=720&lines=I+like+understanding+how+things+work.;Currently+deepening+my+DSA+%26+C%2B%2B+fundamentals.;Exploring+Competitive+Programming+%26+Open+Source.;Learning+today.+Building+tomorrow." alt="Typing introduction" />
 </p>
@@ -70,24 +68,21 @@ I enjoy learning by doing: experimenting, getting things wrong, debugging, and g
   <img src="https://raw.githubusercontent.com/SumanCodex/SumanCodex/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution snake" />
 </p>
 
-
-## `05 / principles`
-
-- **Fundamentals first.** Understand the why, not just the syntax.
-- **Consistency over intensity.** Small improvements compound.
-- **Build to learn.** Projects should teach something, not just decorate a profile.
-- **Stay curious.** Explore beyond the current comfort zone.
-- **Contribute openly.** Learn from the community and give back.
-
 ## `06 / find_me`
 
 <p align="center">
-  <a href="https://github.com/SumanCodex"><img src="https://img.shields.io/badge/GitHub-SumanCodex-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://leetcode.com/"><img src="https://img.shields.io/badge/LeetCode-Practice-111827?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>
-  <a href="https://codeforces.com/"><img src="https://img.shields.io/badge/Codeforces-Compete-111827?style=for-the-badge&logo=codeforces&logoColor=1F8ACB" alt="Codeforces" /></a>
-  <a href="https://www.codechef.com/"><img src="https://img.shields.io/badge/CodeChef-Solve-111827?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
-  <a href="https://www.hackerrank.com/"><img src="https://img.shields.io/badge/HackerRank-Learn-111827?style=for-the-badge&logo=hackerrank&logoColor=2EC866" alt="HackerRank" /></a>
-</p>
+  <a href="https://github.com/SumanCodex"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://leetcode.com/sumancodex"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://codeforces.com/sumancodex"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"  /></a>
+  <a href="https://www.codechef.com/sumancodex"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
+  <a href="https://www.hackerrank.com/sumancodex"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>
+  <a href="https://unstop.com/sumancodex"><img src="https://img.shields.io/badge/Unstop-3B49DF?style=for-the-badge&logo=unstop&logoColor=white" alt="Unstop" /></a>
+  <a href="https://takeuforward.org/sumancodex">
+  <img src="https://img.shields.io/badge/TUF-252525?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2bPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTMgNWgxOHY0aC03djEwSDEwVjloLTd6Ii8%2bPC9zdmc%2b&logoColor=white" alt="TUF" />
+  </a>
+  <a href="https://cssbattle.dev/sumancodex">
+  <img src="https://img.shields.io/badge/CSS_Battle-1B1B1B?style=for-the-badge&logo=css&logoColor=FFD700" alt="CSS Battle" />
+</a>
 
 <p align="center">
   <img src="./assets/footer.svg" width="100%" alt="Keep learning. Keep building." />
