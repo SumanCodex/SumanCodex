@@ -10,22 +10,22 @@ permissions:
   contents: write
 
 jobs:
-  build:
+  generate:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v4
-
-      - name: Generate streak stats
+      - name: Generate streak SVG
         uses: DenverCoder1/github-readme-streak-stats@v1
         with:
-          options: user=${{ github.repository_owner }}&theme=bear&hide_border=false
-          path: streak.svg
+          USER: SumanCodex
+          THEME: bear
+          HIDE_BORDER: false
+          OUTPUT_PATH: streak.svg
 
-      - name: Commit updated streak
+      - name: Commit SVG
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add streak.svg
-          git commit -m "Update GitHub streak stats" || exit 0
+          git commit -m "Update streak stats" || exit 0
           git push
