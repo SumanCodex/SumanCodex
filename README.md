@@ -71,8 +71,6 @@ I enjoy learning by doing: experimenting, getting things wrong, debugging, and g
 ## `06 / find_me`
 
 <p align="center">
-  <a href="https://takeuforward.org/profile/sumancodex">
-  <img src="https://img.shields.io/badge/TUF-252525?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2bPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTMgNWgxOHY0aC03djEwSDEwVjloLTd6Ii8%2bPC9zdmc%2b&logoColor=white" alt="TUF" /></a>
 <a href="https://leetcode.com/sumancodex"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
 <a href="https://www.geeksforgeeks.org/user/sumancodex/"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" /></a>
 <a href="https://codeforces.com/profile/sumancodex"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
