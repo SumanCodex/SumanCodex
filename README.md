@@ -2,6 +2,7 @@
   <img src="./assets/hero.svg" width="100%" alt="Suman Bhattacharya - IT Undergraduate at JGEC" />
 </p>
 
+
 <p align="center">
   <a href="https://github.com/SumanCodex"><img src="https://komarev.com/ghpvc/?username=SumanCodex&style=for-the-badge&color=6366f1&label=PROFILE+VIEWS" alt="Profile views" /></a>
   <img src="https://img.shields.io/badge/STATUS-LEARNING-22d3ee?style=for-the-badge&labelColor=0b1020" alt="Learning" />
