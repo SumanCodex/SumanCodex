@@ -37,7 +37,7 @@ I enjoy learning by doing: experimenting, getting things wrong, debugging, and g
 
 <p align="center"><b>LANGUAGES & DATABASES</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,mysql&theme=dark" alt="C, C++, Python, Java and MySQL" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,mysql&theme=dark" alt="C, C++, Python, Java and MySQL" />
 </p>
 
 <p align="center"><b>WEB DEVELOPMENT</b></p>
