@@ -35,7 +35,7 @@ I enjoy learning by doing: experimenting, getting things wrong, debugging, and g
 
 ## `03 / my_toolkit`
 
-<p align="center"><b>LANGUAGES & DATABASES</b></p>
+<p align="center"><b>LANGUAGES & DATABASE</b></p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,python,mysql&theme=dark" alt="C, C++, Python, Java and MySQL" />
 </p>
