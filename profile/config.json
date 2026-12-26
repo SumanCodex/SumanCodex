@@ -1,0 +1,44 @@
+{
+  "username": "SumanCodex",
+  "name": "Suman",
+  "role": "Competitive Programmer & DSA Enthusiast",
+  "location": "Kharagpur, India",
+  "photo": { "file": "logo.png", "style": "logo", "codeMark": { "x": 15, "y": 28 }, "crop": null, "backgroundTolerance": 45 },
+  "about": [
+    { "message": "Daily DSA and CP questions", "date": "today" },
+    { "message": "995 max rating in Codeforces!", "date": "this week" },
+    { "message": "Started Competitive Programming and DSA in CPP", "date": "last month" },
+    { "message": "Started learning Web Development", "date": "2025" },
+    { "message": "Started learning basics of programming", "date": "2024" }
+  ],
+  "stack": ["C", "C++", "Python", "HTML", "CSS", "JS", "SQL", "Luau"],
+  "projects": [
+    {
+      "name": "Engagement Rate Dashboard",
+      "description": "Calculates engagement rate from the likes, comments, shares and reach you enter, and shows the top post.",
+      "repo": "",
+      "url": "https://sumancodex.github.io/Engagement-Rate-Dashboard/",
+      "language": "HTML, CSS, JS",
+      "tags": ["engagement rate", "dashboard"]
+    },
+    {
+      "name": "Codeforces Solutions",
+      "description": "Codeforces solutions for each questions (updating daily)",
+      "repo": "",
+      "url": "https://github.com/SumanCodex/Codeforces-Solutions",
+      "language": "C++, Python",
+      "tags": ["CP", "DSA"]
+    }
+  ],
+  "links": [
+    { "label": "GitHub", "icon": "github", "url": "https://github.com/SumanCodex" },
+    { "label": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/sumancodex" },
+    { "label": "Insta", "icon": "instagram", "url": "https://www.instagram.com/suman.codex" },
+    { "label": "Email", "icon": "gmail", "url": "mailto:sumanbhattacharya.info@gmail.com" }
+  ],
+  "cycleSeconds": 12,
+  "colours": {
+    "light": { "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A", "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"] },
+    "dark": { "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B", "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"] }
+  }
+}
