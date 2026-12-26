@@ -1,0 +1,50 @@
+{
+  "updatedAt": "2026-12-26T08:40:00.000Z",
+  "totalContributions": 143,
+  "days": [],
+  "commits": 133,
+  "pullRequests": 1,
+  "issues": 0,
+  "stars": 0,
+  "repos": 8,
+  "followers": 1,
+  "languages": [
+    { "name": "HTML", "size": 49 },
+    { "name": "JavaScript", "size": 25 },
+    { "name": "CSS", "size": 14 },
+    { "name": "C++", "size": 7 },
+    { "name": "TypeScript", "size": 4 },
+    { "name": "Python", "size": 1 }
+  ],
+  "repoList": [
+    { "name": "SumanCodex", "description": "My GitHub profile README", "url": "https://github.com/SumanCodex/SumanCodex", "language": "JavaScript", "color": "#f1e05a" },
+    { "name": "first-contributions", "description": "Help beginners to contribute to open source projects", "url": "https://github.com/SumanCodex/first-contributions", "language": "", "color": "" },
+    { "name": "Codeforces-Solutions", "description": "A collection of Codeforces solutions", "url": "https://github.com/SumanCodex/Codeforces-Solutions", "language": "C++", "color": "#f34b7d" },
+    { "name": "neetcode-submissions", "description": "My NeetCode.io problem submissions", "url": "https://github.com/SumanCodex/neetcode-submissions", "language": "C++", "color": "#f34b7d" },
+    { "name": "CSS-Battle-Submission-Showcase", "description": "Showcasing submissions from SRISTI 2K26 CSS Battle", "url": "https://github.com/SumanCodex/CSS-Battle-Submission-Showcase", "language": "HTML", "color": "#e34c26" },
+    { "name": "Engagement-Rate-Dashboard", "description": "My first internship project", "url": "https://github.com/SumanCodex/Engagement-Rate-Dashboard", "language": "CSS", "color": "#663399" }
+  ],
+  "currentStreak": 20,
+  "longestStreak": 20,
+  "codeforces": {
+    "username": "sumancodex",
+    "rating": 995,
+    "maxRating": 995,
+    "rank": "newbie",
+    "maxRank": "newbie",
+    "solvedProblems": 84,
+    "submissions": null
+  },
+  "leetcode": {
+    "username": "sumancodex",
+    "ranking": 2658278,
+    "solved": null,
+    "easy": null,
+    "medium": null,
+    "hard": null,
+    "languages": [
+      { "name": "C++", "solved": 53 },
+      { "name": "Python3", "solved": 4 }
+    ]
+  }
+}

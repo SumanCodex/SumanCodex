@@ -87,22 +87,6 @@ ${body}
 }
 
 /* ---------- data ---------- */
-function sampleData() {
-  const rand = seeded(42);
-  const end = Date.UTC(2026, 11, 26);
-  const days = [];
-  for (let t = end - 364 * 864e5; t <= end; t += 864e5) {
-    const date = new Date(t);
-    const level = rand() < 0.45 ? 0 : 1 + Math.floor(rand() * rand() * 4);
-    days.push({ date: date.toISOString().slice(0, 10), weekday: date.getUTCDay(), level, count: level && level * 2 - 1 });
-  }
-  return {
-    sample: true, days, totalContributions: days.reduce((a, d) => a + d.count, 0),
-    commits: 214, pullRequests: 9, issues: 4, stars: 3, repos: 8, followers: 1, repoList: [],
-    languages: [['C++', 52], ['Python', 18], ['HTML', 13], ['CSS', 10], ['JavaScript', 7]].map(([name, size]) => ({ name, size })),
-  };
-}
-
 function streaks(days) {
   let best = [], run = [];
   for (const d of days) {
@@ -267,7 +251,7 @@ const about = (p) => {
   });
 };
 
-const ICON_ALIAS = { c: 'siC', 'c++': 'siCplusplus', python: 'siPython', html: 'siHtml5', css: 'siCss', js: 'siJavascript', github: 'siGithub', gmail: 'siGmail', codeforces: 'siCodeforces', luau: 'siLuau' };
+const ICON_ALIAS = { c: 'siC', 'c++': 'siCplusplus', python: 'siPython', html: 'siHtml5', css: 'siCss', js: 'siJavascript', github: 'siGithub', gmail: 'siGmail', codeforces: 'siCodeforces', leetcode: 'siLeetcode', luau: 'siLuau' };
 const LANGUAGE_COLOURS = { HTML: '#e34c26', CSS: '#663399', JS: '#f1e05a', JavaScript: '#f1e05a', 'C++': '#f34b7d', C: '#555555', Python: '#3572A5', Luau: '#00A2FF' };
 function logo(name, x, y, size, colour) {
   const key = name.toLowerCase();
@@ -317,6 +301,71 @@ const stats = (p, data) => {
   });
 };
 
+const platformCard = (p, { platform, handle, icon, metrics, detail }) => {
+  const max = Math.max(1, ...metrics.map((item) => Number.isFinite(item.barMax) ? item.barMax : (Number.isFinite(item.value) ? item.value : 0)));
+  return card({ w: 630, h: 360, p, title: `${platform} profile: ${handle}; ${metrics.map((item) => `${item.label} ${item.value ?? '—'}`).join(', ')}` }, (text) => {
+    let out = `<g>${logo(icon, 30, 22, 34, p.squares[3])}</g>`;
+    out += text(82, 52, platform, { size: 29, weight: 700 });
+    out += text(600, 48, `@${handle}`, { size: 17, fill: p.muted, anchor: 'end' });
+
+    const columns = metrics.length;
+    const usable = 560;
+    const col = usable / columns;
+    metrics.forEach((item, i) => {
+      const cx = 35 + col * i + col / 2;
+      const value = item.value == null ? '—' : Number(item.value).toLocaleString('en-US');
+      const numeric = Number.isFinite(item.value) ? item.value : 0;
+      const barMax = Number.isFinite(item.barMax) ? item.barMax : max;
+      const blocks = numeric > 0 ? Math.max(1, Math.min(7, Math.round((Math.log(numeric + 1) / Math.log(barMax + 1)) * 7))) : 0;
+      for (let b = 0; b < 7; b++) {
+        const width = Math.min(48, col - 14);
+        const y = 224 - b * 19;
+        const fill = b < blocks ? p.squares[Math.min(4, 1 + Math.floor((b / 6) * 4))] : p.squares[0];
+        out += `<rect x="${n(cx - width / 2)}" y="${y}" width="${n(width)}" height="15" rx="4" fill="${fill}"${anim('drop', i * 0.18 + b * 0.07)}/>`;
+      }
+      out += `<g${anim('fade', 0.5 + i * 0.2)}>${text(cx, 95, value, { size: 27, weight: 700, anchor: 'middle' })}</g>`;
+      out += text(cx, 260, item.label, { size: 17, fill: p.muted, anchor: 'middle' });
+    });
+
+    if (detail) out += text(35, 315, detail, { size: 16, fill: p.muted });
+    return out;
+  });
+};
+
+const codeforcesCard = (p, data) => {
+  const cf = data.codeforces;
+  const rank = cf.rank && cf.rank !== 'Unrated' ? cf.rank : 'Unrated';
+  const maxRank = cf.maxRank && cf.maxRank !== 'Unrated' ? cf.maxRank : 'Unrated';
+  return platformCard(p, {
+    platform: 'Codeforces', handle: cf.username, icon: 'codeforces',
+    metrics: [
+      { label: 'rating', value: cf.rating },
+      { label: 'max rating', value: cf.maxRating },
+      { label: 'solved', value: cf.solvedProblems },
+    ],
+    detail: `Rank: ${rank}  ·  Peak rank: ${maxRank}`,
+  });
+};
+
+const leetcodeCard = (p, data) => {
+  const lc = data.leetcode;
+  const cPlusPlus = (lc.languages ?? []).find((item) => item.name.toLowerCase() === 'c++')?.solved ?? null;
+  const python = (lc.languages ?? []).find((item) => item.name.toLowerCase().includes('python'))?.solved ?? null;
+  const hasDifficultyStats = [lc.solved, lc.easy, lc.medium, lc.hard].every(Number.isFinite);
+  const detail = hasDifficultyStats
+    ? `Total: ${lc.solved}  ·  Easy: ${lc.easy}  ·  Medium: ${lc.medium}  ·  Hard: ${lc.hard}`
+    : 'Total and difficulty breakdown refresh automatically from LeetCode.';
+  return platformCard(p, {
+    platform: 'LeetCode', handle: lc.username, icon: 'leetcode',
+    metrics: [
+      { label: 'C++ solved', value: cPlusPlus, barMax: 100 },
+      { label: 'Python solved', value: python, barMax: 20 },
+      { label: 'global rank', value: lc.ranking, barMax: 3000000 },
+    ],
+    detail,
+  });
+};
+
 function shares(languages) {
   let list = languages.filter((l) => l.size > 0);
   if (list.length > 6) list = [...list.slice(0, 5), { name: 'Other', size: list.slice(5).reduce((a, l) => a + l.size, 0) }];
@@ -352,37 +401,51 @@ const languages = (p, data) => {
 };
 
 const streak = (p, data) => {
-  const { best, current } = streaks(data.days);
-  const range = (s) => (s.length ? `${niceDate(s[0].date)} to ${niceDate(s.at(-1).date)}` : 'no run of active days now');
-  const days = (k) => `${k} ${k === 1 ? 'day' : 'days'}`;
-  return card({ w: 1280, h: 350, p, sample: data.sample, title: `${data.totalContributions} contributions in the past year, current streak ${days(current.length)}, longest streak ${days(best.length)}` }, (text) => {
+  const { best, current } = streaks(data.days ?? []);
+  const currentCount = data.currentStreak ?? current.length;
+  const bestCount = data.longestStreak ?? best.length;
+  const range = (run) => (run.length ? `${niceDate(run[0].date)} to ${niceDate(run.at(-1).date)}` : 'updated on the next daily sync');
+  const dayLabel = (count) => `${count} ${count === 1 ? 'day' : 'days'}`;
+  const hasCalendar = (data.days ?? []).length > 0;
+  return card({ w: 1280, h: 350, p, title: `${data.totalContributions} contributions in the past year, current streak ${dayLabel(currentCount)}, longest streak ${dayLabel(bestCount)}` }, (text) => {
     let out = text(36, 46, 'Contributions in the past year', { size: 24, weight: 700 });
-    const weeks = [];
-    for (const d of data.days) {
-      if (!weeks.length || d.weekday === 0) weeks.push([]);
-      weeks.at(-1).push(d);
-    }
-    const pitch = Math.min(18, 954 / weeks.length), size = pitch - 3;
-    const inBest = new Map(best.map((d, i) => [d.date, i]));
-    const step = Math.min(0.25, 3 / Math.max(1, best.length));
-    let lit = '', month = '', lastLabel = -3;
-    weeks.forEach((week, w) => {
-      const x = 36 + w * pitch;
-      const m = new Date(`${week[0].date}T00:00:00Z`).toLocaleDateString('en-GB', { month: 'short', timeZone: 'UTC' });
-      if (m !== month && w - lastLabel >= 3 && w < weeks.length - 1) { out += text(x, 84, m, { size: 14, fill: p.muted }); lastLabel = w; }
-      month = m;
-      let column = '';
-      for (const d of week) {
-        const y = 98 + d.weekday * pitch;
-        column += rect(x, y, size, p.squares[d.level]);
-        if (inBest.has(d.date)) lit += rect(x, y, size, p.squares[4], ` stroke="${p.text}" stroke-width="1.5"${anim('lit', 0.5 + inBest.get(d.date) * step)}`);
+    if (hasCalendar) {
+      const weeks = [];
+      for (const day of data.days) {
+        if (!weeks.length || day.weekday === 0) weeks.push([]);
+        weeks.at(-1).push(day);
       }
-      out += `<g${anim('fade', w * 0.022)}>${column}</g>`;
-    });
-    out += lit + text(36, 262, 'Outlined: longest streak', { size: 16, fill: p.muted });
-    [[data.totalContributions.toLocaleString('en-US'), 'total contributions', `${niceDate(data.days[0].date)} to ${niceDate(data.days.at(-1).date)}`],
-      [days(current.length), 'current streak', range(current)],
-      [days(best.length), 'longest streak', range(best)]].forEach(([value, label, dates], i) => {
+      const pitch = Math.min(18, 954 / weeks.length), size = pitch - 3;
+      const inBest = new Map(best.map((day, i) => [day.date, i]));
+      const step = Math.min(0.25, 3 / Math.max(1, best.length));
+      let lit = '', month = '', lastLabel = -3;
+      weeks.forEach((week, w) => {
+        const x = 36 + w * pitch;
+        const m = new Date(`${week[0].date}T00:00:00Z`).toLocaleDateString('en-GB', { month: 'short', timeZone: 'UTC' });
+        if (m !== month && w - lastLabel >= 3 && w < weeks.length - 1) { out += text(x, 84, m, { size: 14, fill: p.muted }); lastLabel = w; }
+        month = m;
+        let column = '';
+        for (const day of week) {
+          const y = 98 + day.weekday * pitch;
+          column += rect(x, y, size, p.squares[day.level]);
+          if (inBest.has(day.date)) lit += rect(x, y, size, p.squares[4], ` stroke="${p.text}" stroke-width="1.5"${anim('lit', 0.5 + inBest.get(day.date) * step)}`);
+        }
+        out += `<g${anim('fade', w * 0.022)}>${column}</g>`;
+      });
+      out += lit + text(36, 262, 'Outlined: longest streak', { size: 16, fill: p.muted });
+    } else {
+      out += text(50, 150, 'Contribution calendar will appear after the first automatic sync.', { size: 20, fill: p.muted });
+      out += text(50, 185, 'The daily workflow fetches the full GitHub contribution history.', { size: 16, fill: p.muted });
+    }
+
+    const totalDates = hasCalendar ? `${niceDate(data.days[0].date)} to ${niceDate(data.days.at(-1).date)}` : 'last 365 days';
+    const currentDates = hasCalendar ? range(current) : 'live GitHub streak';
+    const bestDates = hasCalendar ? range(best) : 'live GitHub streak';
+    [
+      [data.totalContributions.toLocaleString('en-US'), 'total contributions', totalDates],
+      [dayLabel(currentCount), 'current streak', currentDates],
+      [dayLabel(bestCount), 'longest streak', bestDates],
+    ].forEach(([value, label, dates], i) => {
       const y = 70 + i * 92;
       out += `<g${anim('fade', 0.8 + i * 0.4)}>${text(1020, y, value, { size: 34, weight: 700, fill: p.squares[3] })}${text(1020, y + 24, label, { size: 17 })}${text(1020, y + 46, dates, { size: 13, fill: p.muted })}</g>`;
     });
@@ -432,19 +495,26 @@ const link = (p, item) => card({ w: 300, h: 90, p, title: item.label }, (text) =
   return out;
 });
 
-const footer = (p) => card({ w: 1280, h: 190, p, title: 'git push origin main: Everything up-to-date' }, (text) => {
-  let out = `<g${anim('fade', 0)}>${text(56, 54, '$ git push origin main', { size: 26, weight: 700 })}</g>`;
-  for (let i = 0; i < 48; i++) {
-    const x = 56 + i * 24.4;
-    out += rect(x, 82, 20, p.squares[0]) + rect(x, 82, 20, p.squares[i > 43 ? 4 : 3], anim('fill', 0.4 + i * 0.045));
-  }
-  out += `<g class="blink" style="animation-delay:1.4s">${text(56, 150, 'Everything up-to-date', { size: 24, fill: p.muted })}</g>`;
-  return out;
-});
+const footer = (p, data) => {
+  const synced = new Date(data.updatedAt).toLocaleString('en-IN', {
+    timeZone: 'Asia/Kolkata', day: '2-digit', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit', hour12: true,
+  });
+  return card({ w: 1280, h: 190, p, title: `Profile statistics last synced ${synced} IST` }, (text) => {
+    let out = `<g${anim('fade', 0)}>${text(56, 54, '$ profile:update --daily', { size: 26, weight: 700 })}</g>`;
+    for (let i = 0; i < 48; i++) {
+      const x = 56 + i * 24.4;
+      out += rect(x, 82, 20, p.squares[0]) + rect(x, 82, 20, p.squares[i > 43 ? 4 : 3], anim('fill', 0.4 + i * 0.045));
+    }
+    out += `<g class="blink" style="animation-delay:1.4s">${text(56, 150, `Updated daily · Last sync: ${synced} IST`, { size: 22, fill: p.muted })}</g>`;
+    return out;
+  });
+};
 
 /* ---------- write everything ---------- */
 const dataFile = here('data/github.json');
-const data = existsSync(dataFile) ? JSON.parse(await readFile(dataFile, 'utf8')) : sampleData();
+if (!existsSync(dataFile)) throw new Error('Live profile data is missing. Run npm run fetch before rendering.');
+const data = JSON.parse(await readFile(dataFile, 'utf8'));
+if (!data.updatedAt || !data.codeforces || !data.leetcode) throw new Error('Profile snapshot is incomplete. Run npm run fetch again.');
 
 const cardsDir = here('cards/');
 await rm(cardsDir, { recursive: true, force: true });
@@ -453,11 +523,12 @@ await mkdir(cardsDir, { recursive: true });
 const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const jobs = [
   ['header', header], ['about', about], ['stack', stack],
-  ['stats', (p) => stats(p, data)], ['languages', (p) => languages(p, data)], ['streak', (p) => streak(p, data)],
-  ['projects', projectsHeading],
+  ['stats', (p) => stats(p, data)], ['languages', (p) => languages(p, data)],
+  ['codeforces', (p) => codeforcesCard(p, data)], ['leetcode', (p) => leetcodeCard(p, data)],
+  ['streak', (p) => streak(p, data)], ['projects', projectsHeading],
   ...config.projects.map((item) => [`project-${slug(item.name)}`, (p) => project(p, item, data)]),
   ...config.links.map((item) => [`link-${slug(item.label)}`, (p) => link(p, item)]),
-  ['footer', footer],
+  ['footer', (p) => footer(p, data)],
 ];
 for (const [name, draw] of jobs) {
   for (const mode of ['light', 'dark']) await writeFile(`${cardsDir}${name}-${mode}.svg`, await draw(config.colours[mode], mode));
@@ -469,23 +540,31 @@ const picture = (name, width, alt, url) => {
 };
 const block = (...items) => `<p align="center">\n${items.join('\n')}\n</p>`;
 const inGroups = (list, size) => Array.from({ length: Math.ceil(list.length / size) }, (_, i) => list.slice(i * size, i * size + size));
-const { best, current } = streaks(data.days);
-const note = data.sample ? ' (sample data)' : '';
-const langText = shares(data.languages).map((l) => `${l.name} ${Math.round(l.exact)}%`).join(', ') || 'none yet';
+const { current, best } = streaks(data.days ?? []);
+const currentCount = data.currentStreak ?? current.length;
+const bestCount = data.longestStreak ?? best.length;
+const langText = shares(data.languages ?? []).map((l) => `${l.name} ${Math.round(l.exact)}%`).join(', ') || 'none yet';
+const leetcodeCpp = data.leetcode.languages?.find((item) => item.name.toLowerCase() === 'c++')?.solved ?? '—';
+const leetcodePython = data.leetcode.languages?.find((item) => item.name.toLowerCase().includes('python'))?.solved ?? '—';
+const leetcodeRank = data.leetcode.ranking == null ? '—' : Number(data.leetcode.ranking).toLocaleString('en-US');
 
 const readme = [
   block(picture('header', '100%', `${config.name}: ${config.role}, ${config.location}`)),
   block(picture('about', '100%', `About me: ${config.about.map((a) => `${a.message} (${a.date})`).join('; ')}`)),
   block(picture('stack', '100%', `Stack: ${config.stack.join(', ')}`)),
   block(
-    picture('stats', '49%', `Stats${note}: ${data.commits} commits in the past year, ${data.pullRequests} pull requests, ${data.issues} issues, ${data.stars} stars, ${data.repos} repos`),
-    picture('languages', '49%', `Languages${note}: ${langText}`),
+    picture('stats', '49%', `GitHub stats: ${data.commits} commits in the past year, ${data.pullRequests} pull requests, ${data.issues} issues, ${data.stars} stars, ${data.repos} repos`),
+    picture('languages', '49%', `GitHub languages: ${langText}`),
   ),
-  block(picture('streak', '100%', `${data.totalContributions} contributions in the past year${note}. Current streak ${current.length} days, longest ${best.length} days`)),
+  block(
+    picture('codeforces', '49%', `Codeforces ${data.codeforces.username}: rating ${data.codeforces.rating}, max rating ${data.codeforces.maxRating}, ${data.codeforces.solvedProblems} solved`),
+    picture('leetcode', '49%', `LeetCode ${data.leetcode.username}: C++ ${leetcodeCpp}, Python ${leetcodePython}, rank ${leetcodeRank}`),
+  ),
+  block(picture('streak', '100%', `${data.totalContributions} contributions in the past year. Current streak ${currentCount} days, longest ${bestCount} days`)),
   block(picture('projects', '100%', 'Projects')),
   ...inGroups(config.projects, 2).map((pair) => block(...pair.map((i) => picture(`project-${slug(i.name)}`, '49%', `${i.name}: ${i.description}`, i.url)))),
-  block(...config.links.map((i) => picture(`link-${slug(i.label)}`, '23%', i.label, i.url))),
-  block(picture('footer', '100%', 'git push origin main: Everything up-to-date')),
+  ...inGroups(config.links, 4).map((group) => block(...group.map((i) => picture(`link-${slug(i.label)}`, '23%', i.label, i.url)))),
+  block(picture('footer', '100%', `Profile statistics last synced ${new Date(data.updatedAt).toISOString()}; refreshed daily via GitHub Actions`)),
 ].join('\n\n');
 await writeFile(here('../README.md'), readme + '\n');
-console.log(`Wrote ${jobs.length * 2} cards and README.md${data.sample ? ' using SAMPLE data' : ''}${photo.found ? '' : ' (no photo yet: placeholder portrait)'}.`);
+console.log(`Wrote ${jobs.length * 2} profile cards and README.md from live profile data.${photo.found ? '' : ' (no photo yet: placeholder portrait)'}`);

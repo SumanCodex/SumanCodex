@@ -1,16 +1,24 @@
-// Every card must parse and rasterise, stay self-contained, and be referenced by the README
+// Every card must parse, be self-contained, and be referenced by the README.
 import { readdir, readFile } from 'node:fs/promises';
+import { existsSync } from 'node:fs';
 import sharp from 'sharp';
 
 const dir = new URL('cards/', import.meta.url);
+const dataFile = new URL('data/github.json', import.meta.url);
 const readme = await readFile(new URL('../README.md', import.meta.url), 'utf8');
-const files = (await readdir(dir)).filter((f) => f.endsWith('.svg'));
+if (!existsSync(dataFile)) throw new Error('Live profile data snapshot is missing.');
+const data = JSON.parse(await readFile(dataFile, 'utf8'));
+if (!data.updatedAt || !data.codeforces?.username || !data.leetcode?.username) {
+  throw new Error('The profile data snapshot is incomplete.');
+}
+
+const files = (await readdir(dir)).filter((file) => file.endsWith('.svg'));
 let bad = 0;
 for (const file of files) {
   const svg = await readFile(new URL(file, dir));
   const source = svg.toString();
   const problems = [];
-  try { await sharp(svg).png().toBuffer(); } catch (e) { problems.push(e.message); }
+  try { await sharp(svg).png().toBuffer(); } catch (error) { problems.push(error.message); }
   if (/<script|<a[\s>]|:hover|\son\w+=|href="http|url\(["']?http/i.test(source)) problems.push('script, link, hover or outside file');
   if (/NaN|undefined|Infinity/.test(source.replace(/base64,[^)]*/g, ''))) problems.push('bad value');
   if (!readme.includes(file)) problems.push('not used in README');

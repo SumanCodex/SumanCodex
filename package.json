@@ -6,6 +6,7 @@
     "fetch": "node profile/fetch.mjs",
     "render": "node profile/render.mjs",
     "check": "node profile/check.mjs",
+    "update": "npm run fetch && npm run render && npm run check",
     "preview": "node profile/preview.mjs"
   },
   "dependencies": {
