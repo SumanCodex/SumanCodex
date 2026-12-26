@@ -11,17 +11,17 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 133 commits in the past year, 1 pull requests, 0 issues, 0 stars, 8 repos"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 134 commits in the past year, 1 pull requests, 0 issues, 0 stars, 8 repos"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="GitHub languages: HTML 49%, JavaScript 25%, CSS 14%, C++ 7%, TypeScript 4%, Python 1%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/codeforces-dark.svg"><img src="profile/cards/codeforces-light.svg" width="49%" alt="Codeforces sumancodex: rating 995, max rating 995, 84 solved"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/codeforces-dark.svg"><img src="profile/cards/codeforces-light.svg" width="49%" alt="Codeforces sumancodex: rating 995, max rating 995, 74 solved"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/leetcode-dark.svg"><img src="profile/cards/leetcode-light.svg" width="49%" alt="LeetCode sumancodex: C++ 53, Python 4, rank 2,658,278"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="143 contributions in the past year. Current streak 20 days, longest 20 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="144 contributions in the past year. Current streak 20 days, longest 20 days"></picture>
 </p>
 
 <p align="center">
@@ -41,5 +41,10 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="Profile statistics last synced 2026-12-26T08:40:00.000Z; refreshed daily via GitHub Actions"></picture>
+<a href="https://www.instagram.com/suman.codex"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-instagram-dark.svg"><img src="profile/cards/link-instagram-light.svg" width="23%" alt="Instagram"></picture></a>
+<a href="mailto:sumanbhattacharya.info@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-email-dark.svg"><img src="profile/cards/link-email-light.svg" width="23%" alt="Email"></picture></a>
+</p>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="Profile statistics last synced 2026-12-26T08:56:19.367Z; refreshed daily via GitHub Actions"></picture>
 </p>
