@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 136 commits in the past year, 1 pull requests, 0 issues, 0 stars, 8 repos"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="GitHub languages: HTML 49%, JavaScript 25%, CSS 14%, C++ 7%, TypeScript 4%, Python 1%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 137 commits in the past year, 1 pull requests, 0 issues, 0 stars, 8 repos"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="GitHub languages: HTML 47%, JavaScript 28%, CSS 13%, C++ 7%, TypeScript 4%, Python 0%"></picture>
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="146 contributions in the past year. Current streak 20 days, longest 20 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="147 contributions in the past year. Current streak 20 days, longest 20 days"></picture>
 </p>
 
 <p align="center">
@@ -38,9 +38,9 @@
 <a href="https://leetcode.com/u/sumancodex/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-leetcode-dark.svg"><img src="profile/cards/link-leetcode-light.svg" width="18.8%" alt="LeetCode"></picture></a>
 <a href="https://codeforces.com/profile/sumancodex"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-codeforces-dark.svg"><img src="profile/cards/link-codeforces-light.svg" width="18.8%" alt="Codeforces"></picture></a>
 <a href="https://www.codechef.com/users/sumancodex"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-codechef-dark.svg"><img src="profile/cards/link-codechef-light.svg" width="18.8%" alt="CodeChef"></picture></a>
-<a href="https://takeuforward.org/profile/sumancodex"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-takeuforward-dark.svg"><img src="profile/cards/link-takeuforward-light.svg" width="18.8%" alt="takeUforward"></picture></a>
+<a href="https://takeuforward.org/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-takeuforward-dark.svg"><img src="profile/cards/link-takeuforward-light.svg" width="18.8%" alt="takeUforward"></picture></a>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="Profile statistics last synced 2026-12-26T09:01:11.880Z; refreshed daily via GitHub Actions"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="Profile statistics last synced 2026-12-26T09:41:06.741Z; refreshed daily via GitHub Actions"></picture>
 </p>
