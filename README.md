@@ -41,10 +41,5 @@
 </p>
 
 <p align="center">
-<a href="https://www.instagram.com/suman.codex"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-instagram-dark.svg"><img src="profile/cards/link-instagram-light.svg" width="23%" alt="Instagram"></picture></a>
-<a href="mailto:sumanbhattacharya.info@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-email-dark.svg"><img src="profile/cards/link-email-light.svg" width="23%" alt="Email"></picture></a>
-</p>
-
-<p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="Profile statistics last synced 2026-12-26T08:56:19.367Z; refreshed daily via GitHub Actions"></picture>
 </p>
