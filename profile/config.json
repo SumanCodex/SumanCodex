@@ -10,17 +10,41 @@
   "photo": {
     "file": "logo.png",
     "style": "logo",
-    "codeMark": { "x": 15, "y": 28 },
+    "codeMark": {
+      "x": 15,
+      "y": 28
+    },
     "crop": null,
     "backgroundTolerance": 45
   },
   "about": [
-    { "message": "Focused on DSA and Competitive Programming in C++", "date": "2026" },
-    { "message": "Started B.Tech in Information Technology at JGEC", "date": "2026" },
-    { "message": "1st place in CSS Battle at SRISTI 2K26", "date": "2026" },
-    { "message": "Started learning programming", "date": "2024" }
+    {
+      "message": "Focused on DSA and Competitive Programming in C++",
+      "date": "2026"
+    },
+    {
+      "message": "Started B.Tech in Information Technology at JGEC",
+      "date": "2026"
+    },
+    {
+      "message": "1st place in CSS Battle at SRISTI 2K26",
+      "date": "2026"
+    },
+    {
+      "message": "Started learning programming",
+      "date": "2024"
+    }
   ],
-  "stack": ["C++", "Python", "C", "HTML", "CSS", "JS", "SQL", "Luau"],
+  "stack": [
+    "C++",
+    "Python",
+    "C",
+    "HTML",
+    "CSS",
+    "JS",
+    "SQL",
+    "Luau"
+  ],
   "projects": [
     {
       "name": "Engagement Rate Dashboard",
@@ -28,7 +52,10 @@
       "repo": "Engagement-Rate-Dashboard",
       "url": "https://sumancodex.github.io/Engagement-Rate-Dashboard/",
       "language": "HTML, CSS, JS",
-      "tags": ["Internship project", "JavaScript"]
+      "tags": [
+        "Internship project",
+        "JavaScript"
+      ]
     },
     {
       "name": "Codeforces Solutions",
@@ -36,16 +63,38 @@
       "repo": "Codeforces-Solutions",
       "url": "https://github.com/SumanCodex/Codeforces-Solutions",
       "language": "C++",
-      "tags": ["Competitive programming", "DSA"]
+      "tags": [
+        "Competitive programming",
+        "DSA"
+      ]
     }
   ],
   "links": [
-    { "label": "GitHub", "icon": "github", "url": "https://github.com/SumanCodex" },
-    { "label": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/sumancodex" },
-    { "label": "Codeforces", "icon": "codeforces", "url": "https://codeforces.com/profile/sumancodex" },
-    { "label": "LeetCode", "icon": "leetcode", "url": "https://leetcode.com/u/sumancodex/" },
-    { "label": "Instagram", "icon": "instagram", "url": "https://www.instagram.com/suman.codex" },
-    { "label": "Email", "icon": "gmail", "url": "mailto:sumanbhattacharya.info@gmail.com" }
+    {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/sumancodex"
+    },
+    {
+      "label": "LeetCode",
+      "icon": "leetcode",
+      "url": "https://leetcode.com/u/sumancodex/"
+    },
+    {
+      "label": "Codeforces",
+      "icon": "codeforces",
+      "url": "https://codeforces.com/profile/sumancodex"
+    },
+    {
+      "label": "CodeChef",
+      "icon": "codechef",
+      "url": "https://www.codechef.com/users/sumancodex"
+    },
+    {
+      "label": "takeUforward",
+      "icon": "takeuforward",
+      "url": "https://takeuforward.org/"
+    }
   ],
   "cycleSeconds": 12,
   "colours": {
@@ -54,14 +103,26 @@
       "border": "#EAD3CC",
       "text": "#1E0B0C",
       "muted": "#7A5E5A",
-      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+      "squares": [
+        "#F1E2DD",
+        "#F7C6BF",
+        "#F08A80",
+        "#E1141A",
+        "#9A0B10"
+      ]
     },
     "dark": {
       "card": "#140A0B",
       "border": "#2E1A1C",
       "text": "#FBF3EC",
       "muted": "#A98F8B",
-      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+      "squares": [
+        "#24100F",
+        "#5A0D12",
+        "#9A1218",
+        "#E1141A",
+        "#FF5A5E"
+      ]
     }
   }
 }

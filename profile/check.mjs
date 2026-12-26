@@ -5,9 +5,19 @@ import sharp from 'sharp';
 
 const dir = new URL('cards/', import.meta.url);
 const dataFile = new URL('data/github.json', import.meta.url);
+const configFile = new URL('config.json', import.meta.url);
 const readme = await readFile(new URL('../README.md', import.meta.url), 'utf8');
 if (!existsSync(dataFile)) throw new Error('Live profile data snapshot is missing.');
 const data = JSON.parse(await readFile(dataFile, 'utf8'));
+const config = JSON.parse(await readFile(configFile, 'utf8'));
+const expectedLinks = ['LinkedIn', 'LeetCode', 'Codeforces', 'CodeChef', 'takeUforward'];
+if (JSON.stringify(config.links.map((item) => item.label)) !== JSON.stringify(expectedLinks)) {
+  throw new Error(`Social links must be exactly: ${expectedLinks.join(', ')}`);
+}
+for (const item of config.links) {
+  if (!item.url || !item.icon) throw new Error(`Incomplete social link configuration: ${item.label}`);
+  if (!readme.includes(item.url)) throw new Error(`Social link missing from README: ${item.label}`);
+}
 if (!data.updatedAt || !data.codeforces?.username || !data.leetcode?.username) {
   throw new Error('The profile data snapshot is incomplete.');
 }

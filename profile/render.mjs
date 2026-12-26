@@ -262,6 +262,8 @@ function logo(name, x, y, size, colour) {
     sql: '<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.700 3.600 3 8 3s8-1.300 8-3V5M4 12c0 1.700 3.600 3 8 3s8-1.300 8-3"/>',
     linkedin: '<rect x="2" y="2" width="20" height="20" rx="3"/><path d="M7 10v7M7 7v.01M11 17v-7M11 13c0-4 6-4 6 0v4"/>',
     email: '<rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 7 9 7 9-7"/>',
+    codechef: '<path d="M4 10c0-3 3-5 8-5s8 2 8 5-3 5-8 5-8-2-8-5Z"/><path d="M4 10v5c0 3 3 5 8 5s8-2 8-5v-5M8 20v2m8-2v2"/>',
+    takeuforward: '<path d="m8 5-6 7 6 7M16 5l6 7-6 7M10 21l4-18"/>',
   }[key] ?? '<path d="m8 7-5 5 5 5M16 7l5 5-5 5"/>';
   return `<g ${at} fill="none" stroke="${colour}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${line}</g>`;
 }
@@ -563,7 +565,7 @@ const readme = [
   block(picture('streak', '100%', `${data.totalContributions} contributions in the past year. Current streak ${currentCount} days, longest ${bestCount} days`)),
   block(picture('projects', '100%', 'Projects')),
   ...inGroups(config.projects, 2).map((pair) => block(...pair.map((i) => picture(`project-${slug(i.name)}`, '49%', `${i.name}: ${i.description}`, i.url)))),
-  ...inGroups(config.links, 4).map((group) => block(...group.map((i) => picture(`link-${slug(i.label)}`, '23%', i.label, i.url)))),
+  ...inGroups(config.links, 5).map((group) => block(...group.map((i) => picture(`link-${slug(i.label)}`, '18.8%', i.label, i.url)))),
   block(picture('footer', '100%', `Profile statistics last synced ${new Date(data.updatedAt).toISOString()}; refreshed daily via GitHub Actions`)),
 ].join('\n\n');
 await writeFile(here('../README.md'), readme + '\n');

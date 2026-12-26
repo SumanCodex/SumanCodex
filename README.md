@@ -34,15 +34,11 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/SumanCodex"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg"><img src="profile/cards/link-github-light.svg" width="23%" alt="GitHub"></picture></a>
-<a href="https://www.linkedin.com/in/sumancodex"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg"><img src="profile/cards/link-linkedin-light.svg" width="23%" alt="LinkedIn"></picture></a>
-<a href="https://codeforces.com/profile/sumancodex"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-codeforces-dark.svg"><img src="profile/cards/link-codeforces-light.svg" width="23%" alt="Codeforces"></picture></a>
-<a href="https://leetcode.com/u/sumancodex/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-leetcode-dark.svg"><img src="profile/cards/link-leetcode-light.svg" width="23%" alt="LeetCode"></picture></a>
-</p>
-
-<p align="center">
-<a href="https://www.instagram.com/suman.codex"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-instagram-dark.svg"><img src="profile/cards/link-instagram-light.svg" width="23%" alt="Instagram"></picture></a>
-<a href="mailto:sumanbhattacharya.info@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-email-dark.svg"><img src="profile/cards/link-email-light.svg" width="23%" alt="Email"></picture></a>
+<a href="https://www.linkedin.com/in/sumancodex"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg"><img src="profile/cards/link-linkedin-light.svg" width="18.8%" alt="LinkedIn"></picture></a>
+<a href="https://leetcode.com/u/sumancodex/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-leetcode-dark.svg"><img src="profile/cards/link-leetcode-light.svg" width="18.8%" alt="LeetCode"></picture></a>
+<a href="https://codeforces.com/profile/sumancodex"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-codeforces-dark.svg"><img src="profile/cards/link-codeforces-light.svg" width="18.8%" alt="Codeforces"></picture></a>
+<a href="https://www.codechef.com/users/sumancodex"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-codechef-dark.svg"><img src="profile/cards/link-codechef-light.svg" width="18.8%" alt="CodeChef"></picture></a>
+<a href="https://takeuforward.org/profile/sumancodex"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-takeuforward-dark.svg"><img src="profile/cards/link-takeuforward-light.svg" width="18.8%" alt="takeUforward"></picture></a>
 </p>
 
 <p align="center">

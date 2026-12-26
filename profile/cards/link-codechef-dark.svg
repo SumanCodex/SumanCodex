@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 96" width="320" height="96" fill="none">
+  
+  <rect x="1" y="1" width="318" height="94" rx="14" fill="#140A0A" stroke="#3B2626" stroke-width="2" />
+
+  
+  <g transform="translate(56, 20) scale(1.1)" stroke="#E61919" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    
+    <path d="M12 20c-4.5 0-8-3-8-7 0-3.5 2.5-6.4 5.9-6.9C11.2 3 14.3 1 18 1s6.8 2 8.1 5.1C29.5 6.6 32 9.5 32 13c0 4-3.5 7-8 7" />
+    
+    <path d="M10 20v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6" />
+    
+    <path d="M10 24h16" />
+    
+    <path d="M14 13c1.5-2 6.5-2 8 0" />
+  </g>
+
+  
+  <text x="118" y="47" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#F9EFEF" letter-spacing="0.3">CodeChef</text>
+
+  
+  <g transform="translate(66, 74)">
+    <rect x="0" y="0" width="8" height="8" rx="1.8" fill="#4A0E0E" />
+    <rect x="12" y="0" width="8" height="8" rx="1.8" fill="#9E1A1A" />
+    <rect x="24" y="0" width="8" height="8" rx="1.8" fill="#E61919" />
+    <rect x="36" y="0" width="8" height="8" rx="1.8" fill="#FF6B6B" />
+
+    <rect x="48" y="0" width="8" height="8" rx="1.8" fill="#4A0E0E" />
+    <rect x="60" y="0" width="8" height="8" rx="1.8" fill="#9E1A1A" />
+    <rect x="72" y="0" width="8" height="8" rx="1.8" fill="#E61919" />
+    <rect x="84" y="0" width="8" height="8" rx="1.8" fill="#FF6B6B" />
+
+    <rect x="96" y="0" width="8" height="8" rx="1.8" fill="#4A0E0E" />
+    <rect x="108" y="0" width="8" height="8" rx="1.8" fill="#9E1A1A" />
+    <rect x="120" y="0" width="8" height="8" rx="1.8" fill="#E61919" />
+    <rect x="132" y="0" width="8" height="8" rx="1.8" fill="#FF6B6B" />
+
+    <rect x="144" y="0" width="8" height="8" rx="1.8" fill="#4A0E0E" />
+    <rect x="156" y="0" width="8" height="8" rx="1.8" fill="#9E1A1A" />
+    <rect x="168" y="0" width="8" height="8" rx="1.8" fill="#E61919" />
+    <rect x="180" y="0" width="8" height="8" rx="1.8" fill="#FF6B6B" />
+  </g>
+</svg>
