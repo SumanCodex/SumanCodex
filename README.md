@@ -11,17 +11,17 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 137 commits in the past year, 1 pull requests, 0 issues, 0 stars, 8 repos"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 138 commits in the past year, 1 pull requests, 0 issues, 0 stars, 8 repos"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="GitHub languages: HTML 47%, JavaScript 28%, CSS 13%, C++ 7%, TypeScript 4%, Python 0%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/codeforces-dark.svg"><img src="profile/cards/codeforces-light.svg" width="49%" alt="Codeforces sumancodex: rating 995, max rating 995, 74 solved"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/leetcode-dark.svg"><img src="profile/cards/leetcode-light.svg" width="49%" alt="LeetCode sumancodex: C++ 53, Python 4, rank 2,658,278"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/codeforces-dark.svg"><img src="profile/cards/codeforces-light.svg" width="49%" alt="Codeforces sumancodex: rating 1009, max rating 1009, 76 solved"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/leetcode-dark.svg"><img src="profile/cards/leetcode-light.svg" width="49%" alt="LeetCode sumancodex: C++ 56, Python 4, rank 2,628,400"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="147 contributions in the past year. Current streak 20 days, longest 20 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="148 contributions in the past year. Current streak 20 days, longest 20 days"></picture>
 </p>
 
 <p align="center">
@@ -42,5 +42,5 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="Profile statistics last synced 2026-12-26T09:41:06.741Z; refreshed daily via GitHub Actions"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="Profile statistics last synced 2026-12-27T05:43:07.465Z; refreshed daily via GitHub Actions"></picture>
 </p>
