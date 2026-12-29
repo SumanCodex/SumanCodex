@@ -1,13 +1,7 @@
 {
-  "updatedAt": "2026-12-28T06:28:10.968Z",
-  "totalContributions": 153,
+  "updatedAt": "2026-12-29T07:04:08.087Z",
+  "totalContributions": 163,
   "days": [
-    {
-      "date": "2025-12-29",
-      "count": 0,
-      "level": 0,
-      "weekday": 1
-    },
     {
       "date": "2025-12-30",
       "count": 0,
@@ -2188,16 +2182,22 @@
     },
     {
       "date": "2026-12-28",
-      "count": 0,
-      "level": 0,
+      "count": 3,
+      "level": 1,
       "weekday": 1
+    },
+    {
+      "date": "2026-12-29",
+      "count": 7,
+      "level": 2,
+      "weekday": 2
     }
   ],
-  "commits": 143,
+  "commits": 152,
   "pullRequests": 1,
   "issues": 0,
   "stars": 0,
-  "repos": 8,
+  "repos": 9,
   "followers": 1,
   "languages": [
     {
@@ -2214,7 +2214,7 @@
     },
     {
       "name": "C++",
-      "size": 16539
+      "size": 19920
     },
     {
       "name": "TypeScript",
@@ -2277,30 +2277,37 @@
       "url": "https://github.com/SumanCodex/Engineering-Drawing-Solutions",
       "language": "HTML",
       "color": "#e34c26"
+    },
+    {
+      "name": "EventPass",
+      "description": null,
+      "url": "https://github.com/SumanCodex/EventPass",
+      "language": "",
+      "color": ""
     }
   ],
-  "currentStreak": 21,
-  "longestStreak": 21,
+  "currentStreak": 23,
+  "longestStreak": 23,
   "codeforces": {
     "username": "sumancodex",
     "rating": 1009,
     "maxRating": 1009,
     "rank": "newbie",
     "maxRank": "newbie",
-    "solvedProblems": 76,
-    "submissions": 140
+    "solvedProblems": 82,
+    "submissions": 149
   },
   "leetcode": {
     "username": "sumancodex",
-    "ranking": 2542631,
-    "solved": 61,
+    "ranking": 2514650,
+    "solved": 62,
     "easy": 44,
-    "medium": 16,
+    "medium": 17,
     "hard": 1,
     "languages": [
       {
         "name": "C++",
-        "solved": 57
+        "solved": 58
       },
       {
         "name": "Python3",
