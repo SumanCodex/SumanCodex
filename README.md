@@ -16,8 +16,8 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/codeforces-dark.svg"><img src="profile/cards/codeforces-light.svg" width="49%" alt="Codeforces sumancodex: rating 1009, max rating 1009, 82 solved"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/leetcode-dark.svg"><img src="profile/cards/leetcode-light.svg" width="49%" alt="LeetCode sumancodex: C++ 58, Python 4, rank 2,514,650"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/codeforces-dark.svg"><img src="profile/cards/codeforces-light.svg" width="49%" alt="Codeforces sumancodex: rating 1009, max rating 1009, 84 solved"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/leetcode-dark.svg"><img src="profile/cards/leetcode-light.svg" width="49%" alt="LeetCode sumancodex: C++ 59, Python 4, rank 2,488,212"></picture>
 </p>
 
 <p align="center">
@@ -42,5 +42,5 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="Profile statistics last synced 2026-12-29T07:04:08.087Z; refreshed daily via GitHub Actions"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="Profile statistics last synced 2026-12-30T06:22:39.703Z; refreshed daily via GitHub Actions"></picture>
 </p>
