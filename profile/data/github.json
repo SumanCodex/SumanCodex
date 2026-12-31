@@ -1,13 +1,7 @@
 {
-  "updatedAt": "2026-12-30T06:22:39.703Z",
-  "totalContributions": 163,
+  "updatedAt": "2026-12-31T06:18:28.249Z",
+  "totalContributions": 168,
   "days": [
-    {
-      "date": "2025-12-31",
-      "count": 0,
-      "level": 0,
-      "weekday": 3
-    },
     {
       "date": "2026-01-01",
       "count": 0,
@@ -2188,12 +2182,18 @@
     },
     {
       "date": "2026-12-30",
-      "count": 0,
-      "level": 0,
+      "count": 1,
+      "level": 1,
       "weekday": 3
+    },
+    {
+      "date": "2026-12-31",
+      "count": 4,
+      "level": 1,
+      "weekday": 4
     }
   ],
-  "commits": 152,
+  "commits": 157,
   "pullRequests": 1,
   "issues": 0,
   "stars": 0,
@@ -2214,11 +2214,11 @@
     },
     {
       "name": "C++",
-      "size": 19920
+      "size": 21807
     },
     {
       "name": "TypeScript",
-      "size": 9811
+      "size": 9812
     }
   ],
   "repoList": [
@@ -2286,28 +2286,28 @@
       "color": ""
     }
   ],
-  "currentStreak": 23,
-  "longestStreak": 23,
+  "currentStreak": 25,
+  "longestStreak": 25,
   "codeforces": {
     "username": "sumancodex",
     "rating": 1009,
     "maxRating": 1009,
     "rank": "newbie",
     "maxRank": "newbie",
-    "solvedProblems": 84,
-    "submissions": 152
+    "solvedProblems": 86,
+    "submissions": 154
   },
   "leetcode": {
     "username": "sumancodex",
-    "ranking": 2488212,
-    "solved": 63,
-    "easy": 45,
+    "ranking": 2436848,
+    "solved": 64,
+    "easy": 46,
     "medium": 17,
     "hard": 1,
     "languages": [
       {
         "name": "C++",
-        "solved": 59
+        "solved": 60
       },
       {
         "name": "Python3",
